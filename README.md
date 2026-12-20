@@ -171,8 +171,7 @@ This version was built primarily for **educational purposes**. The following fea
 
 Shahrekord University — Faculty of Engineering — Department of Computer Engineering
 
-[![GitHub](https://img.shields.io/badge/GitHub-<username>-181717?style=for-the-badge&logo=github)](https://github.com/<username>)
-[![Email](https://img.shields.io/badge/Email-<your.email>@example.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:<your.email>@example.com)
+[![Email](https://img.shields.io/badge/Email-<abolfazlnajafpour6>@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:<abolfazlnajafpour6>@gmail.com)
 
 **Supervisor:** Dr. Abbas Hori  
 
