@@ -153,34 +153,44 @@ The project is designed with a clean, layered architecture (MVVM + Repository) t
 - **Android SDK** with minimum API level **<MIN_API>**
 - An emulator or physical Android device
 
-⚠️ Current Version Limitations
-❌ No real payment gateway integration
+## ⚠️ Current Version Limitations
 
-❌ Order cancellation not implemented
+This version was built primarily for **educational purposes**. The following features are intentionally not implemented yet:
 
-❌ Product search, filtering, and sorting not available
+| Limitation | Details |
+|---|---|
+| ❌ **No real payment** | No payment gateway or bank integration; the "awaiting payment" status is displayed only. |
+| ❌ **No order cancellation** | Users cannot cancel a placed order in this version. |
+| ❌ **No search / filter / sort** | Product search, filtering, and sorting are not available. |
+| ❌ **No review replies** | Users can submit reviews and ratings, but replying to reviews is not supported. |
+| ⚠️ **Backend dependency** | The app requires a running backend API for products, authentication, addresses, notifications, and orders. |
 
-❌ Review replies not supported
+> These items are planned as future improvements — see the [Roadmap](#-roadmap) section.
 
-ℹ️ Built primarily for educational purposes
-  
 
-📄 Project Documentation
-Full project documentation (in Persian) is available in the docs/ folder:
+## 👤 Author
 
-📘 docs/project-document.docx
-
-👤 Author
 <div align="center">
-Abolfazl Najafpour
 
-Shahrekord University — Department of Computer Engineering
+**Abolfazl Najafpour**
+
+Shahrekord University — Faculty of Engineering — Department of Computer Engineering
+
+[![GitHub](https://img.shields.io/badge/GitHub-<username>-181717?style=for-the-badge&logo=github)](https://github.com/<username>)
+[![Email](https://img.shields.io/badge/Email-<your.email>@example.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:<your.email>@example.com)
+
+**Supervisor:** Dr. Abbas Hori  
+**Student ID:** 4011406157
 
 </div>
 
+---
+
 <div align="center">
-⭐ If you found this project useful, please consider giving it a star!
+
+**⭐ If you found this project useful, please consider giving it a star!**
 
 Made with ❤️ and Kotlin
 
-</div> ``
+</div>
+
