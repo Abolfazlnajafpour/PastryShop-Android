@@ -42,11 +42,6 @@ Android app for ordering cakes and pastries built with Kotlin, Jetpack Compose, 
 
 The project is designed with a clean, layered architecture (MVVM + Repository) to be **educational, maintainable, and extensible**.
 
-> **Student:** Abolfazl Najafpour  
-> **Student ID:** 4011406157  
-> **Supervisor:** Dr. Abbas Hori  
-> **University:** Shahrekord University — Faculty of Engineering — Department of Computer Engineering
-
 ---
 
 ## ✨ Features
@@ -180,7 +175,6 @@ Shahrekord University — Faculty of Engineering — Department of Computer Engi
 [![Email](https://img.shields.io/badge/Email-<your.email>@example.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:<your.email>@example.com)
 
 **Supervisor:** Dr. Abbas Hori  
-**Student ID:** 4011406157
 
 </div>
 
