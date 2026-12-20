@@ -154,8 +154,6 @@ This version was built primarily for **educational purposes**. The following fea
 | ❌ **No review replies** | Users can submit reviews and ratings, but replying to reviews is not supported. |
 | ⚠️ **Backend dependency** | The app requires a running backend API for products, authentication, addresses, notifications, and orders. |
 
-> These items are planned as future improvements — see the [Roadmap](#-roadmap) section.
-
 
 ## 👤 Author
 
