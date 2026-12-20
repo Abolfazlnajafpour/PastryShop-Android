@@ -75,19 +75,19 @@ The project is designed with a clean, layered architecture (MVVM + Repository) t
 
 <div align="center">
 
-| Layer | Technology | Logo |
-|---|---|---|
-| **Language** | Kotlin | <img src="https://skillicons.dev/icons?i=kotlin" width="28"/> |
-| **UI** | Jetpack Compose + Material 3 | <img src="https://skillicons.dev/icons?i=jetpackcompose" width="28"/> |
+| Layer | Technology |
+|---|---|
+| **Language** | Kotlin |
+| **UI** | Jetpack Compose + Material 3 | 
 | **Architecture** | MVVM + Repository | — |
-| **Networking** | Retrofit + OkHttp + Gson | <img src="https://skillicons.dev/icons?i=retrofit" width="28"/> |
-| **Local DB** | Room | <img src="https://skillicons.dev/icons?i=sqlite" width="28"/> |
+| **Networking** | Retrofit + OkHttp + Gson |
+| **Local DB** | Room | 
 | **Key-Value Storage** | DataStore | — |
-| **Dependency Injection** | Dagger Hilt | <img src="https://skillicons.dev/icons?i=hilt" width="28"/> |
-| **Async** | Coroutines + viewModelScope | <img src="https://skillicons.dev/icons?i=kotlin" width="28"/> |
-| **Navigation** | Navigation Compose | — |
-| **Build** | Gradle (Kotlin DSL) | <img src="https://skillicons.dev/icons?i=gradle" width="28"/> |
-| **IDE** | Android Studio | <img src="https://skillicons.dev/icons?i=androidstudio" width="28"/> |
+| **Dependency Injection** | Dagger Hilt |
+| **Async** | Coroutines + viewModelScope |
+| **Navigation** | Navigation Compose | 
+| **Build** | Gradle (Kotlin DSL) | 
+| **IDE** | Android Studio | 
 
 </div>
 
@@ -96,4 +96,59 @@ The project is designed with a clean, layered architecture (MVVM + Repository) t
 ## 🏗️ Architecture
 
 The project follows **MVVM + Repository** with a unidirectional data flow:
+┌─────────────────────────────────────────────────────────────┐
+│ UI Layer │
+│ Jetpack Compose + Material 3 │
+└───────────────────────────┬─────────────────────────────────┘
+│
+▼
+┌─────────────────────────────────────────────────────────────┐
+│ ViewModel Layer │
+│ HomeViewModel · ShopViewModel · ProductDetail... │
+└───────────────────────────┬─────────────────────────────────┘
+│
+▼
+┌─────────────────────────────────────────────────────────────┐
+│ Repository Layer │
+│ HomeRepository · ShopRepository · ProductDetail... │
+└───────────────┬─────────────────────────────┬───────────────┘
+│ │
+▼ ▼
+┌───────────────────────────┐ ┌─────────────────────────────┐
+│ Remote Source │ │ Local Source │
+│ Retrofit + OkHttp + API │ │ Room + DataStore │
+└───────────────────────────┘ └─────────────────────────────┘
 
+---
+
+## 📸 Screenshots
+
+<div align="center">
+
+| Home | Product Details | Custom Cake |
+|:---:|:---:|:---:|
+| <img src="docs/screenshots/home.png" width="230"/> | <img src="docs/screenshots/product-detail.png" width="230"/> | <img src="docs/screenshots/custom-cake.png" width="230"/> |
+
+| Shopping Cart | Address & Delivery | Profile |
+|:---:|:---:|:---:|
+| <img src="docs/screenshots/cart.png" width="230"/> | <img src="docs/screenshots/address.png" width="230"/> | <img src="docs/screenshots/profile.png" width="230"/> |
+
+</div>
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- **Android Studio** Hedgehog (2023.1.1) or newer
+- **JDK 17**
+- **Android SDK** with minimum API level **<MIN_API>**
+- An emulator or physical Android device
+
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/<username>/<repo-name>.git
+   cd <repo-name>
