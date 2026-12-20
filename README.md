@@ -31,9 +31,7 @@ Android app for ordering cakes and pastries built with Kotlin, Jetpack Compose, 
 - [Screenshots](#-screenshots)
 - [Getting Started](#-getting-started)
 - [Limitations](#-current-version-limitations)
-- [Roadmap](#-roadmap)
 - [Documentation](#-project-documentation)
-- [License](#-license)
 - [Author](#-author)
 
 ---
@@ -132,17 +130,17 @@ The project is designed with a clean, layered architecture (MVVM + Repository) t
 
 <div align="center">
 
-| Home | Product Details |
-|:---:|:---:|
-| <img src="https://github.com/user-attachments/assets/c671462f-22b6-49ad-8a9d-5b6c706012f3" width="260" alt="Home"/> | <img src="https://github.com/user-attachments/assets/ac40229b-e864-48dc-bd6b-3fa122dcd231" width="260" alt="Product Details"/> |
+| Home | | Product Details |
+|:---:|:---:|:---:|
+| <img src="https://github.com/user-attachments/assets/c671462f-22b6-49ad-8a9d-5b6c706012f3" width="260" alt="Home"/> | &nbsp;&nbsp;&nbsp;&nbsp; | <img src="https://github.com/user-attachments/assets/ac40229b-e864-48dc-bd6b-3fa122dcd231" width="260" alt="Product Details"/> |
 
-| Custom Cake | Shopping Cart |
-|:---:|:---:|
-| <img src="https://github.com/user-attachments/assets/e879b93e-f9e8-4421-9748-5764281d33ad" width="260" alt="Custom Cake"/> | <img src="https://github.com/user-attachments/assets/80134d89-688b-45b4-a308-af083e13ebd2" width="260" alt="Shopping Cart"/> |
+| Custom Cake | | Shopping Cart |
+|:---:|:---:|:---:|
+| <img src="https://github.com/user-attachments/assets/e879b93e-f9e8-4421-9748-5764281d33ad" width="260" alt="Custom Cake"/> | &nbsp;&nbsp;&nbsp;&nbsp; | <img src="https://github.com/user-attachments/assets/80134d89-688b-45b4-a308-af083e13ebd2" width="260" alt="Shopping Cart"/> |
 
-| Address & Delivery | Profile |
-|:---:|:---:|
-| <img src="https://github.com/user-attachments/assets/2c37f3f2-4853-4cb0-8116-aa83852374d7" width="260" alt="Address & Delivery"/> | <img src="https://github.com/user-attachments/assets/4134c7f3-92db-4bb1-ae6f-a94f896bc30c" width="260" alt="Profile"/> |
+| Address & Delivery | | Profile |
+|:---:|:---:|:---:|
+| <img src="https://github.com/user-attachments/assets/2c37f3f2-4853-4cb0-8116-aa83852374d7" width="260" alt="Address & Delivery"/> | &nbsp;&nbsp;&nbsp;&nbsp; | <img src="https://github.com/user-attachments/assets/4134c7f3-92db-4bb1-ae6f-a94f896bc30c" width="260" alt="Profile"/> |
 
 </div>
 
@@ -154,3 +152,35 @@ The project is designed with a clean, layered architecture (MVVM + Repository) t
 - **JDK 17**
 - **Android SDK** with minimum API level **<MIN_API>**
 - An emulator or physical Android device
+
+⚠️ Current Version Limitations
+❌ No real payment gateway integration
+
+❌ Order cancellation not implemented
+
+❌ Product search, filtering, and sorting not available
+
+❌ Review replies not supported
+
+ℹ️ Built primarily for educational purposes
+  
+
+📄 Project Documentation
+Full project documentation (in Persian) is available in the docs/ folder:
+
+📘 docs/project-document.docx
+
+👤 Author
+<div align="center">
+Abolfazl Najafpour
+
+Shahrekord University — Department of Computer Engineering
+
+</div>
+
+<div align="center">
+⭐ If you found this project useful, please consider giving it a star!
+
+Made with ❤️ and Kotlin
+
+</div> ``
