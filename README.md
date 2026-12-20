@@ -1,9 +1,7 @@
 # PastryShop-Android
 Android app for ordering cakes and pastries built with Kotlin, Jetpack Compose, MVVM, Retrofit, Room, and Hilt
 <div align="center">
-
-<img src="docs/screenshots/logo.png" alt="Pastry Shop Logo" width="140"/>
-
+   
 # 🍰 Pastry Shop
 
 ### Android Cake & Pastry Ordering App
@@ -100,20 +98,30 @@ The project follows **MVVM + Repository** with a unidirectional data flow:
 │ UI Layer │
 │ Jetpack Compose + Material 3 │
 └───────────────────────────┬─────────────────────────────────┘
+
+
 │
 ▼
+
+
 ┌─────────────────────────────────────────────────────────────┐
 │ ViewModel Layer │
 │ HomeViewModel · ShopViewModel · ProductDetail... │
 └───────────────────────────┬─────────────────────────────────┘
+
 │
 ▼
+
 ┌─────────────────────────────────────────────────────────────┐
 │ Repository Layer │
 │ HomeRepository · ShopRepository · ProductDetail... │
 └───────────────┬─────────────────────────────┬───────────────┘
-│ │
-▼ ▼
+
+
+│ 
+▼
+
+
 ┌───────────────────────────┐ ┌─────────────────────────────┐
 │ Remote Source │ │ Local Source │
 │ Retrofit + OkHttp + API │ │ Room + DataStore │
@@ -127,11 +135,17 @@ The project follows **MVVM + Repository** with a unidirectional data flow:
 
 | Home | Product Details | Custom Cake |
 |:---:|:---:|:---:|
-| <img src="docs/screenshots/home.png" width="230"/> | <img src="docs/screenshots/product-detail.png" width="230"/> | <img src="docs/screenshots/custom-cake.png" width="230"/> |
+| <img src="<img width="250" height="450" alt="image" src="https://github.com/user-attachments/assets/c671462f-22b6-49ad-8a9d-5b6c706012f3" />
+"/> | <img src="<img width="250" height="450" alt="image" src="https://github.com/user-attachments/assets/ac40229b-e864-48dc-bd6b-3fa122dcd231" />
+"/> | <img src="<img width="250" height="450" alt="image" src="https://github.com/user-attachments/assets/e879b93e-f9e8-4421-9748-5764281d33ad" />
+"/> |
 
 | Shopping Cart | Address & Delivery | Profile |
 |:---:|:---:|:---:|
-| <img src="docs/screenshots/cart.png" width="230"/> | <img src="docs/screenshots/address.png" width="230"/> | <img src="docs/screenshots/profile.png" width="230"/> |
+| <img src="<img width="250" height="450" alt="image" src="https://github.com/user-attachments/assets/80134d89-688b-45b4-a308-af083e13ebd2" />
+"/> | <img src="<img width="250" height="450" alt="image" src="https://github.com/user-attachments/assets/2c37f3f2-4853-4cb0-8116-aa83852374d7" />
+"/> | <img src="<img width="250" height="450" alt="image" src="https://github.com/user-attachments/assets/4134c7f3-92db-4bb1-ae6f-a94f896bc30c" />
+"/> |
 
 </div>
 
@@ -145,10 +159,3 @@ The project follows **MVVM + Repository** with a unidirectional data flow:
 - **JDK 17**
 - **Android SDK** with minimum API level **<MIN_API>**
 - An emulator or physical Android device
-
-### Installation
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/<username>/<repo-name>.git
-   cd <repo-name>
