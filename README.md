@@ -93,39 +93,38 @@ The project is designed with a clean, layered architecture (MVVM + Repository) t
 
 ## 🏗️ Architecture
 
-The project follows **MVVM + Repository** with a unidirectional data flow:
-┌─────────────────────────────────────────────────────────────┐
+
 │ UI Layer │
 │ Jetpack Compose + Material 3 │
-└───────────────────────────┬─────────────────────────────────┘
+
 
 
 │
 ▼
 
 
-┌─────────────────────────────────────────────────────────────┐
+
 │ ViewModel Layer │
 │ HomeViewModel · ShopViewModel · ProductDetail... │
-└───────────────────────────┬─────────────────────────────────┘
+
 
 │
 ▼
 
-┌─────────────────────────────────────────────────────────────┐
+
 │ Repository Layer │
 │ HomeRepository · ShopRepository · ProductDetail... │
-└───────────────┬─────────────────────────────┬───────────────┘
+
 
 
 │ 
 ▼
 
 
-┌───────────────────────────┐ ┌─────────────────────────────┐
+
 │ Remote Source │ │ Local Source │
 │ Retrofit + OkHttp + API │ │ Room + DataStore │
-└───────────────────────────┘ └─────────────────────────────┘
+
 
 ---
 
