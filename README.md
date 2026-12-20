@@ -132,27 +132,19 @@ The project is designed with a clean, layered architecture (MVVM + Repository) t
 
 <div align="center">
 
-| Home | Product Details | Custom Cake |
-|:---:|:---:|:---:|
-| <img src="<img width="100" height="200" alt="image" src="https://github.com/user-attachments/assets/c671462f-22b6-49ad-8a9d-5b6c706012f3" />
+| Home | Product Details |
+|:---:|:---:|
+| <img src="https://github.com/user-attachments/assets/c671462f-22b6-49ad-8a9d-5b6c706012f3" width="260" alt="Home"/> | <img src="https://github.com/user-attachments/assets/ac40229b-e864-48dc-bd6b-3fa122dcd231" width="260" alt="Product Details"/> |
 
-"/> | <img src="<img width="100" height="200" alt="image" src="https://github.com/user-attachments/assets/ac40229b-e864-48dc-bd6b-3fa122dcd231" />
+| Custom Cake | Shopping Cart |
+|:---:|:---:|
+| <img src="https://github.com/user-attachments/assets/e879b93e-f9e8-4421-9748-5764281d33ad" width="260" alt="Custom Cake"/> | <img src="https://github.com/user-attachments/assets/80134d89-688b-45b4-a308-af083e13ebd2" width="260" alt="Shopping Cart"/> |
 
-"/> | <img src="<img width="100" height="200" alt="image" src="https://github.com/user-attachments/assets/e879b93e-f9e8-4421-9748-5764281d33ad" />
-"/> |
-
-| Shopping Cart | Address & Delivery | Profile |
-|:---:|:---:|:---:|
-| <img src="<img width="100" height="200" alt="image" src="https://github.com/user-attachments/assets/80134d89-688b-45b4-a308-af083e13ebd2" />
-
-"/> | <img src="<img width="100" height="200" alt="image" src="https://github.com/user-attachments/assets/2c37f3f2-4853-4cb0-8116-aa83852374d7" />
-
-"/> | <img src="<img width="100" height="200" alt="image" src="https://github.com/user-attachments/assets/4134c7f3-92db-4bb1-ae6f-a94f896bc30c" />
-"/> |
+| Address & Delivery | Profile |
+|:---:|:---:|
+| <img src="https://github.com/user-attachments/assets/2c37f3f2-4853-4cb0-8116-aa83852374d7" width="260" alt="Address & Delivery"/> | <img src="https://github.com/user-attachments/assets/4134c7f3-92db-4bb1-ae6f-a94f896bc30c" width="260" alt="Profile"/> |
 
 </div>
-
----
 
 ## 🚀 Getting Started
 
