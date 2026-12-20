@@ -44,3 +44,4 @@ An Android application for ordering cakes and pastries online. In addition to di
 | Async operations | Coroutines + viewModelScope |
 | Navigation | Navigation Compose |
 
+## Data Flow
