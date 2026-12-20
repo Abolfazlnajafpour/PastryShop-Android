@@ -13,10 +13,6 @@ Android app for ordering cakes and pastries built with Kotlin, Jetpack Compose, 
 [![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
-[![GitHub stars](https://img.shields.io/github/stars/<username>/<repo-name>?style=social)](https://github.com/<username>/<repo-name>/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/<username>/<repo-name>?style=social)](https://github.com/<username>/<repo-name>/network/members)
-[![GitHub last commit](https://img.shields.io/github/last-commit/<username>/<repo-name>?style=flat-square)](https://github.com/<username>/<repo-name>/commits)
-
 </div>
 
 ---
