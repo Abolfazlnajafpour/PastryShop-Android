@@ -31,7 +31,6 @@ Android app for ordering cakes and pastries built with Kotlin, Jetpack Compose, 
 - [Screenshots](#-screenshots)
 - [Getting Started](#-getting-started)
 - [Limitations](#-current-version-limitations)
-- [Documentation](#-project-documentation)
 - [Author](#-author)
 
 ---
